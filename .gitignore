@@ -1,0 +1,28 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+# Frontend / Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# Local databases, large SQL seed dumps & env files
+database/seed_postgres.sql
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
